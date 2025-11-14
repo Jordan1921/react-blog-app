@@ -1,0 +1,44 @@
+body.light {
+  background: #f8f8f8;
+  color: #222;
+}
+
+body.dark {
+  background: #1e1e1e;
+  color: #eee;
+}
+
+main {
+  padding: 20px;
+  min-height: 80vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
